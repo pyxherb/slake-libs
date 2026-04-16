@@ -1,0 +1,9 @@
+module plat.fs.path;
+
+public class Path {
+	public native operator new(string path);
+
+	public native string get_root_name();
+	public native string get_root_dir();
+	public native string get_body();
+}

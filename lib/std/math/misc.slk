@@ -1,0 +1,59 @@
+module std.math;
+
+//
+// Meaning of suffixes:
+//
+// (None) - The default implementation, provides the same behavior between hardwares.
+// Fast - Usually faster but the behaviors may be different between hardwares.
+// Prec - The result may get more precise but the behaviors may be different between hardwares.
+//
+
+//
+// Sine functions
+//
+public native fn sin(f32 x) -> f32;
+public native fn sin_fast(f32 x) -> f32;
+public native fn sin_prec(f32 x) -> f32;
+public native fn sin(f64 x) -> f64;
+public native fn sin_fast(f64 x) -> f64;
+public native fn sin_prec(f64 x) -> f64;
+
+//
+// Cosine functions
+//
+public native fn cos(f32 x) -> f32;
+public native fn cos_fast(f32 x) -> f32;
+public native fn cos_prec(f32 x) -> f32;
+public native fn cos(f64 x) -> f64;
+public native fn cos_fast(f64 x) -> f64;
+public native fn cos_prec(f64 x) -> f64;
+
+//
+// Tangent functions
+//
+public native fn tan(f32 x) -> f32;
+public native fn tan_fast(f32 x) -> f32;
+public native fn tan_prec(f32 x) -> f32;
+public native fn tan(f64 x) -> f64;
+public native fn tan_fast(f64 x) -> f64;
+public native fn tan_prec(f64 x) -> f64;
+
+//
+// Square root functions
+//
+public native fn sqrt(f32 x) -> f32;
+public native fn sqrt_fast(f32 x) -> f32;
+public native fn sqrt_prec(f32 x) -> f32;
+public native fn sqrt(f64 x) -> f64;
+public native fn sqrt_fast(f64 x) -> f64;
+public native fn sqrt_prec(f64 x) -> f64;
+
+//
+// Cube root functions
+//
+public native fn cbrt(f32 x) -> f32;
+public native fn cbrt_fast(f32 x) -> f32;
+public native fn cbrt_prec(f32 x) -> f32;
+public native fn cbrt(f64 x) -> f64;
+public native fn cbrt_fast(f64 x) -> f64;
+public native fn cbrt_prec(f64 x) -> f64;

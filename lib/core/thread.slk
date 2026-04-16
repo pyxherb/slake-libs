@@ -1,0 +1,11 @@
+module core.thread;
+
+use std.core.traits;
+use std.core.except;
+
+class Thread final {
+	public native fn Thread(work: traits.ICallable<(), void>);
+	public native fn Thread(work: traits.ICallable<(), void>, stack_size: usize);
+}
+
+public native fn yield();

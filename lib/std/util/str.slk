@@ -1,0 +1,9 @@
+module std.util.str;
+
+public interface IString<T> : core.traits.IIndex<usize, T> {
+
+}
+
+public fn find_first_of(s: u8string, c: u8) -> usize;
+public fn find_first_of(s: u16string, c: u16) -> usize;
+public fn find_first_of(s: u32string, c: u32) -> usize;

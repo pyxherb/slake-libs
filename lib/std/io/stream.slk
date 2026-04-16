@@ -1,0 +1,29 @@
+module std.io.stream;
+
+use {
+    except = core.except
+}
+
+public interface IBasicStream {
+    bool eof();
+    void close();
+}
+
+public interface ISeekableStream : IBasicStream {
+	void seek_abs(off: u64);
+    void seek_diff(off: i64);
+    void seek_end(off: u64);
+	usize tell();
+}
+
+public interface IInputStream : IBasicStream {
+	byte[] read(num_bytes: usize);
+}
+
+public interface IOutputStream : IBasicStream {
+	usize write(data: byte[]);
+    void flush();
+}
+
+public interface IIOStream : IInputStream + IOutputStream {
+}

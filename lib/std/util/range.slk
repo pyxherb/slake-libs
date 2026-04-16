@@ -1,0 +1,30 @@
+module std.util.range;
+
+class Range<T>: iterator::BidirIterable<T> {
+	let begin: T, end: T;
+	let stepper: fn () -> usize;
+	usize i;
+
+	public operator new(begin: T, end: T, stepper: fn () -> usize) {
+		this.begin = begin;
+		this.end = end;
+		this.stepper = stepper;
+		i = 0;
+	}
+
+	public override @T next() {
+		return stepper(++i);
+	}
+
+	public override @T last() {
+		return stepper(--i);
+	}
+
+	public override @T cur() {
+		return stepper(i);
+	}
+
+	public @T operator[](usize n) {
+		return stepper(n);
+	}
+}

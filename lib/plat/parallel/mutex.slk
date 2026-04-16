@@ -1,0 +1,10 @@
+module plat.parallel.mutex;
+
+public native class Mutex {
+	public native fn new();
+
+	public native fn lock();
+	public native fn unlock();
+	public native fn try_lock() -> bool;
+	public native fn is_locked() -> bool;
+}
